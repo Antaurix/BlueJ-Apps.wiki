@@ -5,7 +5,7 @@ Welcome to the BlueJ-Apps wiki!
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: {BSC Computing }
 My interest in computers come from the cudiousity and fascination of how your imagination can be transfered on a screen , and how many things you could do and how many oportunities you've got using the technology.
-## CO452 Lesson : {Fri 9:00 Nick}
+## CO452 Lesson : {Fri 9:00 with Andrew}
 1. [App21-01-Enrollments]()   
 2. [App21-02-Grades]()   
 3. [App21-03-Products]()
