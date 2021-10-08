@@ -64,10 +64,10 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 ![Enrolments Tests Stage 1]![](https://github.com/Antaurix/BlueJ-Apps/blob/master/app211-enrollments/images/App21-01-Object.png )   
 
-*To be replaced by links to the students own text files*        
+       
 
 [Test](https://github.com/Antaurix/BlueJ-Apps/blob/master/app211-enrollments/tests/Tests01.txt)
-[Tests Stage 2](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
+
 
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
