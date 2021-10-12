@@ -31,7 +31,11 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 | BB1DSC1 | BSc Data Science |
 | BB1BMI1 | BSc Business Management |
 
-![](https://github.com/Antaurix/BlueJ-Apps/blob/master/app211-enrollments/images/App21-01-Object.png)   
+** This is a workbench screenshot after i finished the first assignment.**
+
+![](https://github.com/Antaurix/BlueJ-Apps/blob/master/app211-enrollments/images/bench1.png)  
+
+**This a link to my text file where i record all the movements.**
 
 [Tests](https://github.com/Antaurix/BlueJ-Apps/blob/master/app211-enrollments/tests/Tests01.txt)
 
