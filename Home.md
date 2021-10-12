@@ -1,7 +1,7 @@
 Welcome to the BlueJ-Apps wiki!
 
-# Student Name: Boris Ionut
-## Student ID: {100190418}
+# Student Name: **Boris Ionut**
+## Student ID: **100190418**
 
 ## Course: **BSC Computing **
 My interest in computers come from the cudiousity and fascination of how your imagination can be transfered on a screen , and how many things you could do and how many oportunities you've got using the technology.
