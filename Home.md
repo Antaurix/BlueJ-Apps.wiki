@@ -1,11 +1,11 @@
 Welcome to the BlueJ-Apps wiki!
 
-# Student Name:   <span style="color:blue"> Boris Ionut </span>
-## Student ID: 100190418
+# Student Name:  _Boris Ionut _
+## Student ID: _100190418_
 
-## Course: BSC Computing 
+## Course: _BSC Computing _
 My interest in computers come from the curiosity and fascination of how your imagination can be transferred on a screen , and how many things you could do and how many opportunities you've got using the technology.
-## CO452 Lesson: Fri 9:00 with Andrew
+## CO452 Lesson:_ Fri 9:00 with Andrew_
 1. [App21-01-Enrollments](https://github.com/Antaurix/BlueJ-Apps/wiki/App21-01-Enrolments)   
 2. [App21-02-Grades]()   
 3. [App21-03-Products]()
