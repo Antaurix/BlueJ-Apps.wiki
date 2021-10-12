@@ -60,12 +60,12 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 ### Student Testing
 
-This is the final result after completing all the enrollment tasks.
+**This is the final result after completing all the enrollment tasks.**
   
 ![](https://github.com/Antaurix/BlueJ-Apps/blob/master/app211-enrollments/images/2%20-%20enrollments%20-%20finished.png) 
 
        
-Click here for the text file:
+**Click here for the text file:**
 [Test](https://github.com/Antaurix/BlueJ-Apps/blob/master/app211-enrollments/tests/Tests01.txt)
 
 
