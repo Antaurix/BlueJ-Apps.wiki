@@ -1,6 +1,6 @@
 Welcome to the BlueJ-Apps wiki!
 
-# Student Name: | _Boris Ionut_ |
+# Student Name:  <span style="color: red;"> | _Boris Ionut_ | </span>
 ## Student ID: | _100190418_ |
 
 ## Course: | _BSC Computing_ |
