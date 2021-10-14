@@ -13,6 +13,3 @@ My interest in computers come from the curiosity and fascination of how your ima
 5. [App21-05-Songs]()
 5. [App21-06-Zuul]()
 
-<style>
-H1{color:Blue !important;}
-</style>
