@@ -33,7 +33,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 **This is a workbench screenshot after i finished the first assignment.**
 
-![](https://github.com/Antaurix/BlueJ-Apps/blob/master/app211-enrollments/images/bench1.png)  
+![](https://github.com/Antaurix/BlueJ-Apps/blob/master/app211-enrollments/images/1%20enrollment.png)
 
 **This a link to my text file where i record all the movements.**
 
@@ -62,7 +62,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 **This is the final result after completing all the enrollment tasks.**
   
-![](https://github.com/Antaurix/BlueJ-Apps/blob/master/app211-enrollments/images/2%20-%20enrollments%20-%20finished.png) 
+![](https://github.com/Antaurix/BlueJ-Apps/blob/master/app211-enrollments/images/2%20-%20enrollments.png)
 
        
 **Click here for the text file:**
