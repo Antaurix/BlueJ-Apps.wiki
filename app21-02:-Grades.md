@@ -96,10 +96,9 @@ The text file should be stored in the repository, and a link to that file added 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. The application can be accessed only by the BlueJ app.
+2. You can add as many students and modules as you wish.
+3. The use of the application is a basic one.
+4. The code is very complex for the result we expect to receive.
+5. The idea of the app is basic and concrete.
