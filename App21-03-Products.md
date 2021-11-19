@@ -48,7 +48,6 @@ Test your app by:-
 10. Add the two products to the stock list
 11. Print the details of the stock list
 
-*to be replaced by the student*
 ![Product Tests]![1] [Test 1](https://github.com/Antaurix/BlueJ-Apps/blob/master/app213-products/tests/test01.txt)
 
 ![1](https://github.com/Antaurix/BlueJ-Apps/blob/master/app213-products/images/app03-1.jpg)
