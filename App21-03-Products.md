@@ -76,8 +76,9 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. 
-2. 
-3. 
+1. **The application can be used only in the BlueJapp**
+2. **The app can be used practically for different stores to track stock and keep count of 
+   how many products are available and how many were sold**
+3. **The app has too many methods and it's connexions can be complicated for an unexperimented user** 
 4. 
 5. 
