@@ -63,19 +63,21 @@ Test stage 2 of your app by:-
 7. Remove a product
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
+     
+![Test2](https://github.com/Antaurix/BlueJ-Apps/blob/master/app213-products/images/app03-2.jpg)    
 
-<em>To be added by the student</em>
+[Test 2](https://github.com/Antaurix/BlueJ-Apps/blob/master/app213-products/tests/test02.txt)  
 
-[A Link to the Terminal Window Printout of Tests Stage 1]()     
-[A Link to the Terminal Window Printout of Tests Stage 2]()        
+`**_Because of the import of the java file from external source , when i run the Remove Product method i received an error.
+    The method is working but i think it will compile without any problem if we didn't used the random generator._**`
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. 
+2. 
+3. 
+4. 
+5. 
