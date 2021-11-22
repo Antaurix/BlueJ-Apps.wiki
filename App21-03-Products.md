@@ -68,17 +68,15 @@ Test stage 2 of your app by:-
 
 [Test 2](https://github.com/Antaurix/BlueJ-Apps/blob/master/app213-products/tests/test02.txt)  
 
-`**_Because of the import of the java file from external source , when i run the Remove Product method i received an error.
-    The method is working but i think it will compile without any problem if we didn't used the random generator._**`
+`**_Because of the import of the java file from an external source, when I run the Remove Product method I received an error.
+    The method is working but I think it will compile without any problem if we didn't use the random generator._**`
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
 1. **The application can be used only in the BlueJapp**
 2. **The app can be used practically for different stores to track stock and keep count of 
    how many products are available and how many were sold**
-3. **The app has too many methods and it's connexions can be complicated for an unexperimented user** 
-4. 
-5. 
+3. **The app has too many methods and its connexions can be complicated for an unexperimented user** 
+4. **Methods within the app could be better compressed and could have a different approach**
+5. **The code can be transformed into a real application with a connection to a database for stock products within a company.**
