@@ -68,8 +68,6 @@ Test stage 2 of your app by:-
 
 [Test 2](https://github.com/Antaurix/BlueJ-Apps/blob/master/app213-products/tests/test02.txt)  
 
-`**_Because of the import of the java file from an external source, when I run the Remove Product method I received an error.
-    The method is working but I think it will compile without any problem if we didn't use the random generator._**`
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
