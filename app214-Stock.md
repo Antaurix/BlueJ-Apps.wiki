@@ -95,13 +95,16 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 6.txt]()   
-[Tests 7 to 11.txt]()   
+[Tests 1 to 10.txt](https://github.com/Antaurix/BlueJ-Apps/blob/master/app214-stock/tests/app214%20stock%20test.txt)   
+ 
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. When trying to add / remove an existing product the app just overwrite it instead of giving a response stating
+   that the product is / isn't already in the database. This could be an impediment for the usage of the application.
+2. In order to be usable by a big company the application should have more options in the selection menu,
+   for example add a description to a product , show similar products etc.
+3. The user interface is too basic with low quality. It will need a redesign in order to be accepted by a big company.
+4. The app should have access to a database of products instead of listing them inside the BlueJ program.
+5. It should be necessary to add a login privileges access, only authorizes logins should be able to use some of the 
+   app commands.
