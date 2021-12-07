@@ -1,8 +1,4 @@
 # App21-04: Stock Application (with console based UI)
-## Java IDEs
-This is the first app that has a user interface, and therefore does not need to use the BlueJ Object-Bench which is a unique feature of BlueJ.
-Some students might like to switch to a professional Java IDE at this point.  The recommended IDE is IntelliJ, please read the [Java IDE wiki page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Java-IDEs) and use this [IntelliJ Template Repository](https://github.com/BNU-CO452/IJ-App214-stock/tree/master)
-
 
 ## Description
 This is the first BlueJ application that will offer a user interface so that the application can be run by a user without using the BlueJ Object Bench.  It is based on the ProductList which contained a list of products that were being delivered and sold.
@@ -70,8 +66,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | ✅ | |
 | 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | ✅  | |
 | 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | ✅ | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |✅  | |
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |✅  | |
 
 
 [Tests 1 to 10.txt](https://github.com/Antaurix/BlueJ-Apps/blob/master/app214-stock/tests/app214%20stock%20test.txt)   
