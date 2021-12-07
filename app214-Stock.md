@@ -1,10 +1,8 @@
 # App21-04: Stock Application (with console based UI)
-*Students need to take a copy of this wiki page for their documentation, See [Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation) which has a link to a video demonstration*
 ## Java IDEs
 This is the first app that has a user interface, and therefore does not need to use the BlueJ Object-Bench which is a unique feature of BlueJ.
 Some students might like to switch to a professional Java IDE at this point.  The recommended IDE is IntelliJ, please read the [Java IDE wiki page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Java-IDEs) and use this [IntelliJ Template Repository](https://github.com/BNU-CO452/IJ-App214-stock/tree/master)
 
-![IJ Image](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IntelliJ_IDEA2.jpg)
 
 ## Description
 This is the first BlueJ application that will offer a user interface so that the application can be run by a user without using the BlueJ Object Bench.  It is based on the ProductList which contained a list of products that were being delivered and sold.
@@ -13,26 +11,8 @@ This application uses the **StockDemo**, **ProductList** and **Product** classes
 
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
-![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/classes.jpg)
-
 ## Requirements
 ### "Running" a Java Program 
-The application should be a standard Java Application with a **Program** class and a main() method which can be used without creating a Program object.
-The main() method in the Program class should create a **StockApp** which can print out a simple heading with the name of the application and the author name (you) and a menu of choices for the user.  It should look something like what is shown below   
-~~~java
-public class Program
-{
-    private static StockApp app;
-    
-    public static void main(String[] args)
-    {
-        app = new StockApp();
-        app.run();
-    }
-}
-~~~
-![Program Heading](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/menu.jpg) 
-  
 Most methods accessed by the user should include good, clear messages to the user (System.out.println), and any method should print out messages to the user that cover most of the simple mistakes a user could make.  Marks will be deducted for unclear or incomplete messages to the user.
 
 ### Basic Requirements - User Menu
@@ -93,7 +73,6 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
 
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
 [Tests 1 to 10.txt](https://github.com/Antaurix/BlueJ-Apps/blob/master/app214-stock/tests/app214%20stock%20test.txt)   
  
