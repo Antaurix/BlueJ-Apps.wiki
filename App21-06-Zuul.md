@@ -36,7 +36,7 @@ Students can work in teams of 2 for this application.
 *The student should add a use case diagram summarising the functionality of the game.  
 This can be reversed engineered or created from scratch before coding is completed.* 
 
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+ 
 
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a full class diagram of their completed game showing attributes and methods* 
@@ -44,7 +44,7 @@ This can be reversed engineered or created from scratch before coding is complet
 The design must be an extension of this basic design which is based on the [Command Design Pattern](https://refactoring.guru/design-patterns/command).
 Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
 
-![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App21-06%20Classes.jpg)
+![Diagram](https://github.com/Antaurix/BlueJ-Apps/blob/master/app216-zuul/images/diagram.png)
 
 *The student should include a more detailed Class Diagram *
 
