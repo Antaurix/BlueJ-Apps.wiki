@@ -78,7 +78,15 @@ These walkthroughs should include*
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 
 ## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 5 issues and a total of 10 issues*
+1. Couldn't managed to fully complete the take items command.
+2. The score and energy stats remain the same in all the stages of the game.
+3. The items are displayed in the map locations but there's no usage for them.
+4. Wasn't able to add more commands that the player could use inside the game.
+5. The player inventory cannot add items using the take command.
 
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+1. Adding a method that will allow a player to finish the game.
+2. Adding a method that will let the player to use the items to access points on the map.
+3. Decreasing the energy and score everytime the player is going from location to location and making it losing the game when the score reaches 0.
+4. Adding NPC's to the game that will provide the player informations.
+5. Creating a more detailed text for every part of the game.
