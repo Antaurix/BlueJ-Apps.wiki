@@ -53,11 +53,9 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 |  Home | "Go Home" from street  | There is no exit in this direction! |  | |    
-| 02 | East from Street | "Go East" from street |  You are Inside a shop: want to buy something ?.
- Exits: west
- This place has the following items: swim-suit |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-## Game Walkthroughs (Testing 40% of total)
+| 02 | East from Street | "Go East" from street |  You are Inside a shop: want to buy something ?.t|  | |    
+| 03 | Take Item | Take swim-suit |  |  | |    
+| 04 | East from shop | "Go East" from shop | There is no exit in this direction! |  |  |
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
 These walkthroughs should include*
