@@ -52,8 +52,10 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 |  Home | "Go Home"  | There is no exit in this direction! |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 01 |  Home | "Go Home" from street  | There is no exit in this direction! |  | |    
+| 02 | East from Street | "Go East" from street |  You are Inside a shop: want to buy something ?.
+ Exits: west
+ This place has the following items: swim-suit |  | |    
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
 
