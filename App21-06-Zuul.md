@@ -56,6 +56,13 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 02 | East from Street | "Go East" from street |  You are Inside a shop: want to buy something ?.t|  | |    
 | 03 | Take Item | Take swim-suit |  |  | |    
 | 04 | East from shop | "Go East" from shop | There is no exit in this direction! |  |  |
+| 05 | West from shop | "Go West" from shop | You are outside on the street. |  |   |
+| 06 | South from shop | "Go South" from street | You are you are in the middle of the city. |  |  |
+| 07 | South from City-Centre | "Go south" from CC | you see a beautiful water and a blue sky. |  |  |
+| 08 | North from Beach | "Go North" from Beach | You are you are in the middle of the city. |  |  |
+| 09 | East from CC | "Go East" from CC |  You are in a building with a lot of history. | | |
+| 10 | Help | "Help" Command | You are lost. You are alone. You wander |  |  |
+ 
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
 These walkthroughs should include*
